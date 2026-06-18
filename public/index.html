@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Vella Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Vella Project</h1>
+
+<input
+    id="topic"
+    placeholder="ProgrammerHumor"
+/>
+
+<button onclick="loadMemes()">
+    Search
+</button>
+
+<button onclick="randomMeme()">
+    Random Meme
+</button>
+<button onclick="toggleTheme()">
+    🌙 Dark Mode
+</button>
+
+
+<br><br>
+
+<h3 id="title"></h3>
+<h4 id="author"></h4>
+<h5 id="subreddit"></h5>
+
+<p id="count"></p>
+
+<img
+    id="meme"
+    width="500"
+/>
+
+<br><br>
+
+<button onclick="nextMeme()">
+    Next Meme
+</button>
+
+<button onclick="showInfo()">
+    Meme Info
+</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
